@@ -4,6 +4,27 @@ Hier steht bei jeder Version, was sich geändert hat. Die neueste Version steht 
 
 Gegliedert in **Neu** (neue Funktionen), **Verbessert** (bestehendes geht besser) und **Behoben** (Fehler korrigiert).
 
+## 1.4.0 – 16.12.2026
+
+### Neu
+- **Richtige Installation:** Savepoint kommt jetzt als Installationsdatei `Savepoint-Setup.msi`. Sie installiert
+  Savepoint nach „Programme“, legt einen Eintrag im Startmenü an (auf Wunsch auch auf dem Desktop) und trägt Savepoint
+  vollständig unter „Apps“ ein, mit Reparieren und Deinstallieren.
+- Deinstallieren über „Apps“ entfernt auch das automatische Backup. Deine Backups, der Schlüssel und deine
+  Einstellungen bleiben.
+- Bei jedem Backup legt Savepoint die **Anleitung zum Neuaufsetzen** neben die Backups. Liegen sie in der Cloud, ist
+  sie so auch auf dem Handy griffbereit.
+
+### Verbessert
+- **Kein USB-Stick mehr nötig:** Auf dem neuen PC lädst du Savepoint einfach von der Download-Seite herunter. Die
+  Anleitung und die Checkliste „Vor dem Neuaufsetzen“ sind entsprechend angepasst: Bei einem Cloud-Ordner erinnert sie
+  an die Zugangsdaten, bei einer Festplatte ans Abziehen und Aufbewahren.
+- Updates installieren die neue Version über Windows Installer, mit Fortschrittsbalken. Für den Weg zurück legt
+  Savepoint auch die bisherige Version ab.
+- Das automatische Backup richtet sich ein, ohne Savepoint vorher noch nach „Programme“ zu kopieren.
+- **Umstieg von 1.3.1 und älter:** Diese Versionen melden 1.4.0 nicht von selbst. Einmal `Savepoint-Setup.msi`
+  herunterladen und installieren; sie ersetzt die bisherige Fassung, Zeitplan und Einstellungen bleiben.
+
 ## 1.3.1 – 15.11.2026
 
 ### Verbessert
